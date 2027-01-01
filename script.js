@@ -577,7 +577,7 @@ document.addEventListener("DOMContentLoaded", function () {
             }
 
             if (selected.length === 0) {
-                alert("Please select at least one offer");
+                alert("Please select at least one member");
                 return;
             }
 
